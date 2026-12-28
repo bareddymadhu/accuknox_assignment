@@ -138,7 +138,7 @@ Accuknox_Django_Trainee_assignment/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+https://github.com/bareddymadhu/accuknox_assignment.git
 cd Accuknox_Django_Trainee_assignment
 ```
 
